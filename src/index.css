@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #2400FF;
+  --color-brand-purple: #9D00FF;
+}
+
+@keyframes floatUpNDown {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes fourColorRotate {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.four-color-animated-border {
+  background: linear-gradient(115deg, #2400FF, #9D00FF, #00FF87, #00F0FF, #FF007A, #2400FF);
+  background-size: 300% 300%;
+  animation: fourColorRotate 3.5s ease infinite;
+}
+
+.four-color-animated-glow {
+  background: linear-gradient(115deg, #2400FF, #9D00FF, #00FF87, #00F0FF, #FF007A, #2400FF);
+  background-size: 300% 300%;
+  animation: fourColorRotate 3.5s ease infinite;
+  filter: blur(16px);
+  opacity: 0.85;
+}
+
+.animate-float-up-down {
+  animation: floatUpNDown 2.8s ease-in-out infinite;
+}
+
+::selection {
+  background-color: #2400FF;
+  color: #ffffff;
+}
