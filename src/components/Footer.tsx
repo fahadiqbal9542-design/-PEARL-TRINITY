@@ -1,6 +1,6 @@
 import React from 'react';
 import { Mail, Globe2, Shield, ArrowUpRight, MessageCircle, Bot } from 'lucide-react';
-import logoImg from '../assets/images/pearl_trinity_pro_logo_1785489753919.jpg';
+import logoImg from '../assets/images/pearl_trinity_logo_nobg_1785495356907.jpg';
 import standingRobotImg from '../assets/images/standing_ai_robot_footer_1785420263169.jpg';
 
 interface FooterProps {
@@ -65,11 +65,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation, onNavigate }
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center space-x-3">
               <div className="p-[2px] rounded-xl four-color-animated-border shadow-lg shrink-0">
-                <div className="w-10 h-10 rounded-[10px] overflow-hidden bg-slate-900">
+                <div className="w-10 h-10 rounded-[10px] overflow-hidden bg-transparent flex items-center justify-center">
                   <img 
                     src={logoImg} 
                     alt="Pearl Trinity Logo" 
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-contain mix-blend-screen bg-transparent scale-110"
                     referrerPolicy="no-referrer"
                   />
                 </div>

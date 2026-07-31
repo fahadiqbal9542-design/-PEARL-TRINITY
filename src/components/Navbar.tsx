@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Sparkles, PhoneCall, Menu, X, MessageCircle } from 'lucide-react';
-import logoImg from '../assets/images/pearl_trinity_pro_logo_1785489753919.jpg';
+import logoImg from '../assets/images/pearl_trinity_logo_nobg_1785495356907.jpg';
 
 interface NavbarProps {
   onOpenConsultation: () => void;
@@ -25,11 +25,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onNavigate }
           className="flex items-center space-x-3 cursor-pointer group"
         >
           <div className="p-[2px] rounded-xl four-color-animated-border shadow-lg group-hover:scale-105 transition-transform shrink-0">
-            <div className="relative w-11 h-11 rounded-[10px] overflow-hidden bg-slate-900">
+            <div className="relative w-11 h-11 rounded-[10px] overflow-hidden bg-transparent flex items-center justify-center">
               <img 
                 src={logoImg} 
                 alt="Pearl Trinity Logo" 
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain mix-blend-screen bg-transparent scale-110"
                 referrerPolicy="no-referrer"
               />
             </div>
